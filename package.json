@@ -1,0 +1,17 @@
+{
+  "name": "ai-faq-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack AI-powered FAQ chatbot with a ChatGPT-style UI (React + Vite) and an Express.js backend.",
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run dev",
+    "build": "npm run build --prefix client",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
